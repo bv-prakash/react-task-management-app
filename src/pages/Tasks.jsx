@@ -44,7 +44,7 @@ const Tasks = () => {
 
     return (
         <section className="py-16 px-4 lg:px-0">
-            <div className="container mx-auto flex flex-col rounded-3xl">
+            <div className="container mx-auto flex flex-col rounded-3xl lg:px-6">
                 <div className="flex justify-between gap-8 mb-6 items-center">
                     <h2 className="text-4xl lg:text-5xl font-bold">Task</h2>
                     <button

@@ -12,7 +12,7 @@ const Login = () => {
         e.preventDefault();
         if (userCred && userCred.email === formData.email && userCred.password === formData.password) {
             localStorage.setItem("user", JSON.stringify(userCred));
-            dispatch({ type: "LOGIN", payload: formData });
+            dispatch({ type: "LOGIN", payload: userCred });
             navigate("/dashboard", { replace: true });
         } else {
             alert('invalida credential');
